@@ -1,0 +1,2 @@
+# This file ensures the models directory is tracked by git
+# The actual .h5 model files are gitignored and will be generated on deployment
